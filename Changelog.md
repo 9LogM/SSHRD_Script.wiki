@@ -1,0 +1,5 @@
+- 01/06/2026,
+   - Fix issue `ERROR: Unable to connect to device` when attempting pwnDFU
+- 01/03/2026, [2785796](https://github.com/9LogM/SSHRD_Script/commit/2785796926ee679fe181a59f585c96ac3625ed5b):
+   - Fix issue `main: Error doing patch_rsa_check()! (img4interposercallback couldn't find branch for ret2!)`
+   - Fix macOS Tahoe (26.x) compatibility
