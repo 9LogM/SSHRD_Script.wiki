@@ -1,3 +1,5 @@
+- 01/06/2026, [0aabaa6](https://github.com/9LogM/SSHRD_Script/commit/0aabaa6cd562fa9cfa1260b321982fe606576538):
+   - Add OTA blocker
 - 01/06/2026, [55c7b90](https://github.com/9LogM/SSHRD_Script/commit/55c7b90f4c4c561cbb7262351258dd4eeea4bae3):
    - Fix intermittent `ERROR: Unable to connect to device` when attempting pwnDFU
 - 01/03/2026, [2785796](https://github.com/9LogM/SSHRD_Script/commit/2785796926ee679fe181a59f585c96ac3625ed5b):
